@@ -23,6 +23,7 @@
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/AK-1217/Leet_code/tree/master/0011-container-with-most-water) |
+| [3842-toggle-light-bulbs](https://github.com/AK-1217/Leet_code/tree/master/3842-toggle-light-bulbs) |
 ## Two Pointers
 |  |
 | ------- |
@@ -35,4 +36,13 @@
 |  |
 | ------- |
 | [0012-integer-to-roman](https://github.com/AK-1217/Leet_code/tree/master/0012-integer-to-roman) |
+| [3842-toggle-light-bulbs](https://github.com/AK-1217/Leet_code/tree/master/3842-toggle-light-bulbs) |
+## Sorting
+|  |
+| ------- |
+| [3842-toggle-light-bulbs](https://github.com/AK-1217/Leet_code/tree/master/3842-toggle-light-bulbs) |
+## Simulation
+|  |
+| ------- |
+| [3842-toggle-light-bulbs](https://github.com/AK-1217/Leet_code/tree/master/3842-toggle-light-bulbs) |
 <!---LeetCode Topics End-->
