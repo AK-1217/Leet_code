@@ -30,6 +30,7 @@
 | [0011-container-with-most-water](https://github.com/AK-1217/Leet_code/tree/master/0011-container-with-most-water) |
 | [0014-longest-common-prefix](https://github.com/AK-1217/Leet_code/tree/master/0014-longest-common-prefix) |
 | [3842-toggle-light-bulbs](https://github.com/AK-1217/Leet_code/tree/master/3842-toggle-light-bulbs) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/AK-1217/Leet_code/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Two Pointers
 |  |
 | ------- |
@@ -57,4 +58,8 @@
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/AK-1217/Leet_code/tree/master/0014-longest-common-prefix) |
+## Prefix Sum
+|  |
+| ------- |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/AK-1217/Leet_code/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 <!---LeetCode Topics End-->
