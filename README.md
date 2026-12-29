@@ -7,6 +7,7 @@
 | [0009-palindrome-number](https://github.com/AK-1217/Leet_code/tree/master/0009-palindrome-number) |
 | [0012-integer-to-roman](https://github.com/AK-1217/Leet_code/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/AK-1217/Leet_code/tree/master/0013-roman-to-integer) |
+| [0672-bulb-switcher-ii](https://github.com/AK-1217/Leet_code/tree/master/0672-bulb-switcher-ii) |
 | [3894-traffic-signal-color](https://github.com/AK-1217/Leet_code/tree/master/3894-traffic-signal-color) |
 ## String
 |  |
@@ -68,4 +69,16 @@
 |  |
 | ------- |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/AK-1217/Leet_code/tree/master/3964-minimum-lights-to-illuminate-a-road) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/AK-1217/Leet_code/tree/master/0672-bulb-switcher-ii) |
+## Depth-First Search
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/AK-1217/Leet_code/tree/master/0672-bulb-switcher-ii) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/AK-1217/Leet_code/tree/master/0672-bulb-switcher-ii) |
 <!---LeetCode Topics End-->
