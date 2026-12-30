@@ -16,6 +16,7 @@
 | [0012-integer-to-roman](https://github.com/AK-1217/Leet_code/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/AK-1217/Leet_code/tree/master/0013-roman-to-integer) |
 | [0014-longest-common-prefix](https://github.com/AK-1217/Leet_code/tree/master/0014-longest-common-prefix) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/AK-1217/Leet_code/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3894-traffic-signal-color](https://github.com/AK-1217/Leet_code/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
 |  |
@@ -32,6 +33,7 @@
 | [0014-longest-common-prefix](https://github.com/AK-1217/Leet_code/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/AK-1217/Leet_code/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/AK-1217/Leet_code/tree/master/0016-3sum-closest) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/AK-1217/Leet_code/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3842-toggle-light-bulbs](https://github.com/AK-1217/Leet_code/tree/master/3842-toggle-light-bulbs) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/AK-1217/Leet_code/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Two Pointers
@@ -49,6 +51,7 @@
 | ------- |
 | [0012-integer-to-roman](https://github.com/AK-1217/Leet_code/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/AK-1217/Leet_code/tree/master/0013-roman-to-integer) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/AK-1217/Leet_code/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3842-toggle-light-bulbs](https://github.com/AK-1217/Leet_code/tree/master/3842-toggle-light-bulbs) |
 ## Sorting
 |  |
@@ -81,4 +84,8 @@
 |  |
 | ------- |
 | [0672-bulb-switcher-ii](https://github.com/AK-1217/Leet_code/tree/master/0672-bulb-switcher-ii) |
+## Counting
+|  |
+| ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/AK-1217/Leet_code/tree/master/2053-kth-distinct-string-in-an-array) |
 <!---LeetCode Topics End-->
