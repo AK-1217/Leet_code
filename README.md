@@ -33,6 +33,7 @@
 | [0014-longest-common-prefix](https://github.com/AK-1217/Leet_code/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/AK-1217/Leet_code/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/AK-1217/Leet_code/tree/master/0016-3sum-closest) |
+| [0075-sort-colors](https://github.com/AK-1217/Leet_code/tree/master/0075-sort-colors) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/AK-1217/Leet_code/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3842-toggle-light-bulbs](https://github.com/AK-1217/Leet_code/tree/master/3842-toggle-light-bulbs) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/AK-1217/Leet_code/tree/master/3964-minimum-lights-to-illuminate-a-road) |
@@ -42,6 +43,7 @@
 | [0011-container-with-most-water](https://github.com/AK-1217/Leet_code/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/AK-1217/Leet_code/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/AK-1217/Leet_code/tree/master/0016-3sum-closest) |
+| [0075-sort-colors](https://github.com/AK-1217/Leet_code/tree/master/0075-sort-colors) |
 ## Greedy
 |  |
 | ------- |
@@ -58,6 +60,7 @@
 | ------- |
 | [0015-3sum](https://github.com/AK-1217/Leet_code/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/AK-1217/Leet_code/tree/master/0016-3sum-closest) |
+| [0075-sort-colors](https://github.com/AK-1217/Leet_code/tree/master/0075-sort-colors) |
 | [3842-toggle-light-bulbs](https://github.com/AK-1217/Leet_code/tree/master/3842-toggle-light-bulbs) |
 ## Simulation
 |  |
@@ -88,4 +91,12 @@
 |  |
 | ------- |
 | [2053-kth-distinct-string-in-an-array](https://github.com/AK-1217/Leet_code/tree/master/2053-kth-distinct-string-in-an-array) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/AK-1217/Leet_code/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/AK-1217/Leet_code/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
